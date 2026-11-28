@@ -50,7 +50,7 @@ The output waveform was verified using EPWave.
 
 ---
 
-### 🌿 Project Vibe ✨
+### 🌸 Project Vibe ✨
 
 > ✨ *When every single ALU opcode passes simulation like magic!* ✨⚡
 
