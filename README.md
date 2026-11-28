@@ -55,5 +55,5 @@ The output waveform was verified using EPWave.
 > ✨ *When every single ALU opcode passes simulation like magic!* 💖⚡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/doge/such_4-bit_ALU/much_Verilog_wow.png" width="260" alt="4-bit-ALU-Verilog cute meme" />
+  <img src="https://media.giphy.com/media/tLD05H89Sokz90GAhy/giphy.gif" width="260" alt="4-bit-ALU-Verilog cute meme" />
 </p>
