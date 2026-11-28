@@ -47,3 +47,13 @@ The output waveform was verified using EPWave.
 - `alu.v` — ALU design
 - `testbench.sv` — Testbench
 - `waveform.png` — Simulation waveform
+
+---
+
+### 😄 Project Vibe
+
+> ⚡ *When all ALU opcodes pass in simulation on the first try!* 😎
+
+<p align="center">
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="320" alt="Project meme" />
+</p>
