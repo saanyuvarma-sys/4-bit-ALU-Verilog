@@ -1,6 +1,6 @@
 # ⚡ 4-bit ALU using Verilog
 
-## Overview
+## 📌 Overview
 A 4-bit Arithmetic Logic Unit (ALU) designed using Verilog HDL.
 
 The ALU performs:
@@ -10,7 +10,7 @@ The ALU performs:
 - OR
 - XOR
 
-## Operation Table
+## 📊 Operation Table
 
 | OP | Operation |
 |----|-----------|
@@ -20,7 +20,7 @@ The ALU performs:
 | 011 | OR |
 | 100 | XOR |
 
-## Inputs and Output
+## 🔌 Inputs and Output
 
 - A: 4-bit input
 - B: 4-bit input
@@ -49,5 +49,5 @@ The output waveform was verified using EPWave.
 - `waveform.png` — Simulation waveform
 
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="260" alt="4-bit-ALU-Verilog preview" />
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="220" alt="4-bit-ALU-Verilog preview" />
 </p>
