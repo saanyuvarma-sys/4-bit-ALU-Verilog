@@ -1,5 +1,8 @@
 # ⚡ 4-bit ALU using Verilog
 
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=flat-square)
+
 ## 📌 Overview
 A 4-bit Arithmetic Logic Unit (ALU) designed using Verilog HDL.
 
@@ -27,22 +30,22 @@ The ALU performs:
 - OP: 3-bit operation selector
 - Result: 4-bit output
 
-## Tools Used
+## 🛠️ Tools Used
 
 - Verilog HDL
 - Icarus Verilog
 - EDA Playground
 - EPWave
 
-## Testing
+## 🧪 Testing
 
 The ALU was tested with multiple input combinations, including zero values, maximum values, arithmetic operations, logic operations, and an invalid operation code.
 
-## Simulation
+## 📈 Simulation
 
 The output waveform was verified using EPWave.
 
-## Project Structure
+## 📁 Project Structure
 
 - `alu.v` — ALU design
 - `testbench.sv` — Testbench
