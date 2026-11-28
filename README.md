@@ -1,7 +1,7 @@
-# ⚡ 4-bit ALU using Verilog
+# ⚡ 4-bit ALU using Verilog 🚀
 
-![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=flat-square)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=for-the-badge)
 
 ## 📌 Overview
 A 4-bit Arithmetic Logic Unit (ALU) designed using Verilog HDL.
@@ -51,6 +51,8 @@ The output waveform was verified using EPWave.
 - `testbench.sv` — Testbench
 - `waveform.png` — Simulation waveform
 
+---
+
 <p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="220" alt="4-bit-ALU-Verilog preview" />
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="240" alt="4-bit-ALU-Verilog preview" />
 </p>
