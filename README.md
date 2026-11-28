@@ -1,5 +1,8 @@
 # ⚡ 4-bit ALU using Verilog 🚀
 
+![Last Commit](https://img.shields.io/github/last-commit/saanyuvarma-sys/=for-the-badge&color=0369A1)
+![Repo Size](https://img.shields.io/github/repo-size/saanyuvarma-sys/=for-the-badge&color=1E293B)
+
 ![Verilog](https://img.shields.io/badge/Verilog-1E293B?style=for-the-badge)
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-334155?style=for-the-badge)
 
