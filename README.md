@@ -50,10 +50,10 @@ The output waveform was verified using EPWave.
 
 ---
 
-### 😄 Project Vibe
+### 🌸 Project Vibe ✨
 
-> ⚡ *When all ALU opcodes pass in simulation on the first try!* 😎
+> ✨ *When every single ALU opcode passes simulation like magic!* 💖⚡
 
 <p align="center">
-  <img src="https://api.memegen.link/images/drake/Doing_4-bit_math_by_hand/Building_a_4-bit_ALU_in_Verilog.png" width="320" alt="Project meme" />
+  <img src="https://api.memegen.link/images/drake/Doing_binary_math_on_paper/Designing_a_cute_4-bit_ALU_in_Verilog.png" width="380" alt="4-bit-ALU-Verilog cute meme" />
 </p>
